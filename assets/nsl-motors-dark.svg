@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 132" width="420" height="132" role="img" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><title>nsl-motors</title>
+<rect x=".75" y=".75" width="418.5" height="130.5" rx="12" fill="#121a2c" stroke="#2a3652" stroke-width="1.5"/>
+<text x="20" y="35" font-size="17" font-weight="600" fill="#f1f4fb">nsl-motors</text>
+<text x="20" y="61" font-size="14" fill="#a9b6d3">Car dealership app for inventory, orders,</text>
+<text x="20" y="81" font-size="14" fill="#a9b6d3">customers and invoices.</text>
+<rect x="20" y="96" width="45" height="22" rx="11" fill="#1f2a44"/><text x="42.5" y="111" font-size="12" text-anchor="middle" fill="#c5d0e8">Java</text>
+<rect x="71" y="96" width="92" height="22" rx="11" fill="#1f2a44"/><text x="117.0" y="111" font-size="12" text-anchor="middle" fill="#c5d0e8">Spring Boot</text>
+<rect x="169" y="96" width="85" height="22" rx="11" fill="#1f2a44"/><text x="211.5" y="111" font-size="12" text-anchor="middle" fill="#c5d0e8">PostgreSQL</text></svg>

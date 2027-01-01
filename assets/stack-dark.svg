@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 132" width="860" height="132" role="img" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"><title>Tech stack</title><rect x=".75" y=".75" width="858.5" height="130.5" rx="12" fill="#121a2c" stroke="#2a3652" stroke-width="1.5"/>
+<text x="20" y="35" font-size="14" font-weight="600" fill="#f1f4fb">Languages</text>
+<rect x="140" y="18" width="64" height="25" rx="12.5" fill="#1f2a44"/><text x="172.0" y="35" font-size="13" text-anchor="middle" fill="#c5d0e8">Python</text>
+<rect x="212" y="18" width="50" height="25" rx="12.5" fill="#1f2a44"/><text x="237.0" y="35" font-size="13" text-anchor="middle" fill="#c5d0e8">Java</text>
+<rect x="270" y="18" width="29" height="25" rx="12.5" fill="#1f2a44"/><text x="284.5" y="35" font-size="13" text-anchor="middle" fill="#c5d0e8">C</text>
+<rect x="307" y="18" width="43" height="25" rx="12.5" fill="#1f2a44"/><text x="328.5" y="35" font-size="13" text-anchor="middle" fill="#c5d0e8">SQL</text>
+<rect x="358" y="18" width="50" height="25" rx="12.5" fill="#1f2a44"/><text x="383.0" y="35" font-size="13" text-anchor="middle" fill="#c5d0e8">Dart</text>
+<rect x="416" y="18" width="57" height="25" rx="12.5" fill="#1f2a44"/><text x="444.5" y="35" font-size="13" text-anchor="middle" fill="#c5d0e8">Swift</text>
+<text x="20" y="71" font-size="14" font-weight="600" fill="#f1f4fb">AI</text>
+<rect x="140" y="54" width="71" height="25" rx="12.5" fill="#1f2a44"/><text x="175.5" y="71" font-size="13" text-anchor="middle" fill="#c5d0e8">PyTorch</text>
+<rect x="219" y="54" width="57" height="25" rx="12.5" fill="#1f2a44"/><text x="247.5" y="71" font-size="13" text-anchor="middle" fill="#c5d0e8">Keras</text>
+<rect x="284" y="54" width="106" height="25" rx="12.5" fill="#1f2a44"/><text x="337.0" y="71" font-size="13" text-anchor="middle" fill="#c5d0e8">scikit-learn</text>
+<rect x="398" y="54" width="106" height="25" rx="12.5" fill="#1f2a44"/><text x="451.0" y="71" font-size="13" text-anchor="middle" fill="#c5d0e8">Transformers</text>
+<text x="20" y="107" font-size="14" font-weight="600" fill="#f1f4fb">Apps and data</text>
+<rect x="140" y="90" width="99" height="25" rx="12.5" fill="#1f2a44"/><text x="189.5" y="107" font-size="13" text-anchor="middle" fill="#c5d0e8">Spring Boot</text>
+<rect x="247" y="90" width="71" height="25" rx="12.5" fill="#1f2a44"/><text x="282.5" y="107" font-size="13" text-anchor="middle" fill="#c5d0e8">FastAPI</text>
+<rect x="326" y="90" width="71" height="25" rx="12.5" fill="#1f2a44"/><text x="361.5" y="107" font-size="13" text-anchor="middle" fill="#c5d0e8">Flutter</text>
+<rect x="405" y="90" width="92" height="25" rx="12.5" fill="#1f2a44"/><text x="451.0" y="107" font-size="13" text-anchor="middle" fill="#c5d0e8">PostgreSQL</text>
+<rect x="505" y="90" width="64" height="25" rx="12.5" fill="#1f2a44"/><text x="537.0" y="107" font-size="13" text-anchor="middle" fill="#c5d0e8">Oracle</text></svg>
